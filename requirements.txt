@@ -1,0 +1,14 @@
+numpy>=1.26,<2.0
+pandas>=2.0
+scikit-learn>=1.3
+torch>=2.2
+streamlit>=1.33
+joblib>=1.3
+yfinance>=0.2.40
+beautifulsoup4>=4.12
+matplotlib>=3.8
+plotly>=5.20
+shap==0.46.0
+# Real FinBERT sentiment (downloads the ProsusAI/finbert model on first run)
+transformers>=4.40
+# torch with GPU: follow https://pytorch.org/get-started

@@ -1,0 +1,52 @@
+{
+  "split": "time_based + calibration slice",
+  "n_train": 202,
+  "n_calib": 51,
+  "n_test": 64,
+  "train_window": [
+    "2010-02-03",
+    "2021-05-14"
+  ],
+  "test_window": [
+    "2021-06-24",
+    "2022-10-17"
+  ],
+  "roc_auc": 0.7534,
+  "accuracy_raw@0.5": 0.5938,
+  "accuracy_cal@tuned": 0.75,
+  "tuned_threshold": 0.2,
+  "f1_cal@tuned": 0.8545,
+  "brier_raw": 0.2262,
+  "brier_calibrated": 0.2047,
+  "ece_raw": 0.2298,
+  "ece_calibrated": 0.2033,
+  "mae_gain_pct": 35.907,
+  "naive_mae_median": 33.464,
+  "traj_rows_test": 12,
+  "base_rate_positive": 0.7344,
+  "feature_names": [
+    "issue_size_cr",
+    "price_band_low",
+    "price_band_high",
+    "pe_ratio",
+    "ronw_pct",
+    "eps",
+    "sub_qib_x",
+    "sub_nii_x",
+    "sub_retail_x",
+    "sub_total_x",
+    "market_return_30d",
+    "market_vol_30d",
+    "news_sentiment",
+    "prospectus_sentiment",
+    "pe_ratio_imputed",
+    "ronw_pct_imputed",
+    "eps_imputed",
+    "finbert_sentiment",
+    "finbert_confidence",
+    "finbert_sentiment",
+    "finbert_confidence"
+  ],
+  "finbert_mean_score": 0.3192,
+  "traj_mae_x": 0.4894
+}
